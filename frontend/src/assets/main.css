@@ -1,0 +1,18 @@
+@import './base.css';
+
+/* Reset conflicting styles - App.vue handles the main layout */
+#app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  transition: 0.4s;
+}
+
+@media (hover: hover) {
+  a:hover {
+    opacity: 0.8;
+  }
+}
